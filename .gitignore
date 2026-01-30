@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.output/
+.vercel/
+.netlify/
+build/
+
+# Cloudflare
+.wrangler/
+.dev.vars
+wrangler.jsonc
+*.jsonc
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pn
